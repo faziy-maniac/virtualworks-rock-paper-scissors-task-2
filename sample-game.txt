@@ -1,0 +1,32 @@
+=== Rock Paper Scissors ===
+Rock beats scissors. Paper beats rock. Scissors beat paper.
+First to 3 round wins takes the match. Draws are played again.
+Rock, paper, or scissors? x
+Enter rock, paper, or scissors (r, p, or s).
+Rock, paper, or scissors? rock
+You played rock. Computer played scissors.
+Round result: You win. Rock beats scissors.
+Score: you 1 - 0 computer
+Rock, paper, or scissors? paper
+You played paper. Computer played rock.
+Round result: You win. Paper beats rock.
+Score: you 2 - 0 computer
+Rock, paper, or scissors? scissors
+You played scissors. Computer played scissors.
+Round result: Draw.
+Score: you 2 - 0 computer
+Rock, paper, or scissors? rock
+You played rock. Computer played paper.
+Round result: Computer wins. Paper beats rock.
+Score: you 2 - 1 computer
+Rock, paper, or scissors? paper
+You played paper. Computer played scissors.
+Round result: Computer wins. Scissors beats paper.
+Score: you 2 - 2 computer
+Rock, paper, or scissors? rock
+You played rock. Computer played scissors.
+Round result: You win. Rock beats scissors.
+Score: you 3 - 2 computer
+You win the match!
+Rematch? (y/n): n
+Thanks for playing!

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24203f">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="./game.css">
+  <script src="./game.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>Rock Paper Scissors</span>
+      </div>
+      <span class="edition">Best of 5</span>
+    </header>
+
+    <section id="welcome" class="panel welcome" aria-labelledby="welcome-title">
+      <div class="eyebrow"><span class="dot"></span> Your move</div>
+      <h1 id="welcome-title">Ready to play?</h1>
+      <p class="intro">Choose rock, paper, or scissors and take on a fair computer opponent.</p>
+      <div class="move-key" aria-label="Game rules">
+        <span>Rock beats scissors</span>
+        <span>Paper beats rock</span>
+        <span>Scissors beat paper</span>
+      </div>
+      <p class="rule-note">First to 3 round wins takes the match. Draws are replayed, so matches can last longer than 5 rounds.</p>
+      <button id="start" class="primary">Start match <span aria-hidden="true">→</span></button>
+    </section>
+
+    <section id="game" class="panel" aria-labelledby="game-title" hidden>
+      <div class="game-meta">
+        <span id="round-label" class="eyebrow">Round 1</span>
+        <span class="first-to">First to <strong>3</strong></span>
+      </div>
+      <h2 id="game-title" tabindex="-1">Choose your move.</h2>
+      <div class="scoreboard" aria-label="Match score">
+        <div class="score-card"><span>You</span><strong id="player-score">0</strong></div>
+        <span class="score-divider" aria-hidden="true">—</span>
+        <div class="score-card"><span>Computer</span><strong id="computer-score">0</strong></div>
+      </div>
+      <div class="move-choices">
+        <button class="move-button" data-move="rock"><span class="move-symbol" aria-hidden="true">✊</span>Rock</button>
+        <button class="move-button" data-move="paper"><span class="move-symbol" aria-hidden="true">✋</span>Paper</button>
+        <button class="move-button" data-move="scissors"><span class="move-symbol" aria-hidden="true">✌</span>Scissors</button>
+      </div>
+      <p id="round-feedback" class="feedback" role="status">Choose a move to play round 1.</p>
+      <button id="quit" class="secondary">End match</button>
+    </section>
+
+    <section id="result" class="panel" aria-labelledby="result-title" hidden>
+      <div class="eyebrow"><span id="result-dot" class="dot"></span> Match complete</div>
+      <h1 id="result-title" tabindex="-1"></h1>
+      <p id="result-copy" class="intro"></p>
+      <div class="result-score">
+        <span>You <strong id="final-player-score">0</strong></span>
+        <span aria-hidden="true">—</span>
+        <span>Computer <strong id="final-computer-score">0</strong></span>
+      </div>
+      <button id="rematch" class="primary">Rematch <span aria-hidden="true">↻</span></button>
+    </section>
+
+    <footer>Rock Paper Scissors <span aria-hidden="true">·</span> Draws leave the score unchanged.</footer>
+  </main>
+</body>
+</html>
